@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Navy Night</title>
+<link rel="stylesheet" href="popup.css">
+<header>
+  <h1>Navy Night</h1>
+  <label class="switch"><input type="checkbox" id="enabled" role="switch" aria-label="Navy Night on all sites"><i></i></label>
+</header>
+<main id="main">
+  <section>
+    <h2 id="host">This site</h2>
+    <div class="seg" id="mode" role="radiogroup" aria-labelledby="host">
+      <label><input type="radio" name="mode" value="smart"><span>Smart</span></label>
+      <label><input type="radio" name="mode" value="filter"><span>Filter</span></label>
+      <label><input type="radio" name="mode" value="off"><span>Off</span></label>
+    </div>
+    <p id="hint"></p>
+  </section>
+  <section>
+    <h2>Colour</h2>
+    <div id="palettes" role="radiogroup" aria-label="Colour"></div>
+  </section>
+  <section>
+    <label class="row"><span>Text brightness</span><input type="range" id="text" min="0" max="100" step="5"><output></output></label>
+    <label class="row"><span>Image brightness</span><input type="range" id="images" min="40" max="100" step="5"><output></output></label>
+    <label class="row"><span>Dim screen</span><input type="range" id="dim" min="0" max="70" step="5"><output></output></label>
+    <label class="row"><span>Warmth</span><input type="range" id="warm" min="0" max="100" step="5"><output></output></label>
+  </section>
+  <section>
+    <div class="head"><h2>Evening</h2><label class="switch"><input type="checkbox" id="eveningOn" role="switch" aria-label="Evening settings"><i></i></label></div>
+    <div id="evening">
+      <div class="times"><label>From <input type="time" id="from"></label><label>to <input type="time" id="to"></label></div>
+      <label class="row"><span>Dim screen</span><input type="range" id="edim" min="0" max="70" step="5"><output></output></label>
+      <label class="row"><span>Warmth</span><input type="range" id="ewarm" min="0" max="100" step="5"><output></output></label>
+    </div>
+  </section>
+</main>
+<footer><span id="keys"></span><button id="reset">Reset</button></footer>
+<script src="../shared/config.js"></script>
+<script src="popup.js"></script>
+</html>

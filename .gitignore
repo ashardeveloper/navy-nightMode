@@ -1,0 +1,12 @@
+# Chrome writes these into unpacked extension folders
+Cached Theme.pak
+_metadata/
+
+# Packed extensions and their private signing keys
+*.crx
+*.pem
+
+# System files
+Thumbs.db
+desktop.ini
+.DS_Store

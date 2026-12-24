@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Navy Night - eye comfort for long study",
+  "short_name": "Navy Night",
+  "version": "1.0.1",
+  "description": "Recolours every website to a calm VS Code style navy. Softens white pages and harsh black dark modes, with evening dimming.",
+  "minimum_chrome_version": "120",
+  "permissions": ["storage", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_popup": "popup/popup.html", "default_title": "Navy Night" },
+  "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "content_scripts": [{
+    "matches": ["<all_urls>"],
+    "js": ["shared/config.js", "content/color.js", "content/css.js", "content/main.js"],
+    "run_at": "document_start",
+    "all_frames": true,
+    "match_about_blank": true,
+    "match_origin_as_fallback": true
+  }],
+  "commands": {
+    "toggle-all": { "suggested_key": { "default": "Alt+Shift+D" }, "description": "Turn Navy Night on or off everywhere" },
+    "toggle-site": { "suggested_key": { "default": "Alt+Shift+S" }, "description": "Turn Navy Night on or off for this site" }
+  }
+}

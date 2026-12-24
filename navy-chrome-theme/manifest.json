@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Navy Night - browser theme",
+  "version": "1.0.0",
+  "description": "VS Code style navy for Chrome's tabs, toolbar and new tab page.",
+  "theme": {
+    "colors": {
+      "frame": [33, 37, 43],
+      "frame_inactive": [29, 31, 35],
+      "frame_incognito": [24, 26, 31],
+      "frame_incognito_inactive": [24, 26, 31],
+      "background_tab": [33, 37, 43],
+      "background_tab_inactive": [29, 31, 35],
+      "toolbar": [40, 44, 52],
+      "toolbar_text": [171, 178, 191],
+      "toolbar_button_icon": [171, 178, 191],
+      "tab_text": [200, 206, 216],
+      "tab_background_text": [139, 147, 161],
+      "tab_background_text_inactive": [120, 128, 142],
+      "bookmark_text": [171, 178, 191],
+      "omnibox_background": [33, 37, 43],
+      "omnibox_text": [171, 178, 191],
+      "ntp_background": [40, 44, 52],
+      "ntp_text": [171, 178, 191],
+      "ntp_link": [97, 175, 239],
+      "ntp_header": [47, 51, 61],
+      "button_background": [40, 44, 52, 0]
+    },
+    "properties": { "ntp_logo_alternate": 1 }
+  }
+}
